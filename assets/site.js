@@ -86,9 +86,98 @@ const translations = {
     alert_sent: "Thanks! Message sent."
   }
 };
+/* Textos sin data-en: texto original: [inglés, español] */
+const extra={
+ "CÁPSULA — 'LA ESTRELLA SOS VOS' TALLERES DE CÓRDOBA": [
+  "CAPSULE — 'LA ESTRELLA SOS VOS' TALLERES DE CÓRDOBA",
+  "CÁPSULA — 'LA ESTRELLA SOS VOS' TALLERES DE CÓRDOBA"
+ ],
+ "KIT OFICIAL TALLERES DE CÓRDOBA 2026 — CAMISETA TITULAR": [
+  "OFFICIAL TALLERES DE CÓRDOBA 2026 KIT — HOME JERSEY",
+  "KIT OFICIAL TALLERES DE CÓRDOBA 2026 — CAMISETA TITULAR"
+ ],
+ "KIT OFICIAL TALLERES DE CÓRDOBA 2026 — CAMISETA ALTERNATIVA 2": [
+  "OFFICIAL TALLERES DE CÓRDOBA 2026 KIT — ALTERNATE JERSEY 2",
+  "KIT OFICIAL TALLERES DE CÓRDOBA 2026 — CAMISETA ALTERNATIVA 2"
+ ],
+ "CÁPSULA LIFESTYLE — 'LA ESTRELLA SOS VOS' TALLERES DE CÓRDOBA": [
+  "LIFESTYLE CAPSULE — 'LA ESTRELLA SOS VOS' TALLERES DE CÓRDOBA",
+  "CÁPSULA LIFESTYLE — 'LA ESTRELLA SOS VOS' TALLERES DE CÓRDOBA"
+ ],
+ "DUKO — Indumentaria Urbana": [
+  "DUKO — Urban Apparel",
+  "DUKO — Indumentaria Urbana"
+ ],
+ "UAR Boots — Los Pumas": [
+  "UAR Boots — Los Pumas",
+  "Botines UAR — Los Pumas"
+ ],
+ "Para este diseño, resignificamos los tradicionales bastones de Talleres de Córdoba, haciéndolos más finos y combinándolos con un azul profundo 'noche' vistiendolos de gala. El escudo se aplicó como una placa plateada en el pecho, un galardón que queda impreso para siempre en la camiseta.": [
+  "For this design we reinterpreted Talleres de Córdoba’s traditional stripes, making them thinner and pairing them with a deep “night” blue that dresses them up for a gala. The crest was applied as a silver plate on the chest, an award that stays on the jersey forever.",
+  "Para este diseño, resignificamos los tradicionales bastones de Talleres de Córdoba, haciéndolos más finos y combinándolos con un azul profundo 'noche' vistiéndolos de gala. El escudo se aplicó como una placa plateada en el pecho, un galardón que queda impreso para siempre en la camiseta."
+ ],
+ "Work": [
+  "Work",
+  "Trabajos"
+ ],
+ "About": [
+  "About",
+  "Sobre mí"
+ ],
+ "Contact": [
+  "Contact",
+  "Contacto"
+ ],
+ "Playground": [
+  "Playground",
+  "Playground"
+ ],
+ "Product Designer": [
+  "Product Designer",
+  "Diseñador de Producto"
+ ],
+ "Team Sport Product Designer": [
+  "Team Sport Product Designer",
+  "Diseñador de Producto · Team Sport"
+ ],
+ "Product Designer · 2017–2025": [
+  "Product Designer · 2017–2025",
+  "Diseñador de Producto · 2017–2025"
+ ],
+ "Designer": [
+  "Designer",
+  "Diseñador"
+ ],
+ "Footwear Designer · 2026": [
+  "Footwear Designer · 2026",
+  "Diseñador de Calzado · 2026"
+ ],
+ "Freelance Designer": [
+  "Freelance Designer",
+  "Diseñador freelance"
+ ],
+ "Skills": [
+  "Skills",
+  "Habilidades"
+ ],
+ "Software": [
+  "Software",
+  "Software"
+ ],
+ "Multidisciplinary Product Designer specialized in sportswear, apparel development and creative direction.": [
+  "Multidisciplinary Product Designer specialized in sportswear, apparel development and creative direction.",
+  "Diseñador de producto multidisciplinario especializado en indumentaria deportiva, desarrollo de prendas y dirección creativa."
+ ]
+};
+const texts=[];
+{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;
+while(n=w.nextNode()){const k=n.nodeValue.trim();if(extra[k]&&!n.parentElement.closest('[data-en],[data-i18n],script'))texts.push([n,k])}}
+document.querySelectorAll('.lang-switcher').forEach(s=>{const en=s.querySelector('[data-lang="en"]'),es=s.querySelector('[data-lang="es"]');es.textContent='ESP';s.prepend(en)});
 function setLang(l){localStorage.setItem('site-lang',l);document.documentElement.lang=l;
 document.querySelectorAll('[data-i18n]').forEach(e=>{const v=translations[l][e.dataset.i18n];if(v)e.innerHTML=v});
-document.querySelectorAll('[data-en]').forEach(e=>{e.dataset.es??=e.textContent;e.textContent=l=='en'?e.dataset.en:e.dataset.es})}
+document.querySelectorAll('[data-en]').forEach(e=>{e.dataset.es??=e.textContent;e.textContent=l=='en'?e.dataset.en:e.dataset.es});
+texts.forEach(([n,k])=>n.nodeValue=extra[k][l=='en'?0:1]);
+document.querySelectorAll('[data-lang]').forEach(b=>{b.classList.toggle('active',b.dataset.lang==l);b.setAttribute('aria-pressed',b.dataset.lang==l)})}
 document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
 setLang(localStorage.getItem('site-lang')||'en');
 

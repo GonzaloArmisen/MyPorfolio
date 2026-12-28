@@ -466,3 +466,4 @@ body{transition:background .4s}body.tinted{background:var(--pbg);color:var(--pfg
 /* Inicio: menos espacio en blanco antes de los trabajos */
 .home-hero{height:82vh;height:82svh;min-height:520px;padding-top:4rem;gap:2rem;background-position:center top;background-size:100% 118%}
 @media(max-width:700px){.home-hero{height:72vh;height:72svh;min-height:480px;padding-top:6rem;background-size:150% 118%}}
+.lang-btn.active,.lang-btn.active:hover{background:#FF4D00;color:#fff}
