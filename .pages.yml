@@ -1,0 +1,26 @@
+media:
+  input: Trabajos
+  output: Trabajos
+content:
+  - name: projects
+    label: Proyectos
+    type: file
+    path: content/projects.json
+    list: true
+    fields:
+      - {name: title, label: Título, type: string, required: true}
+      - {name: slug, label: "Dirección URL (minúsculas y guiones, única)", type: string, required: true}
+      - {name: section, label: Sección, type: select, required: true, options: {values: [work, playground]}}
+      - {name: category, type: string}
+      - {name: company, label: Empresa, type: string}
+      - {name: color, label: "Color de fondo (ej. #0f1a3a; vacío = automático)", type: string}
+      - {name: year, type: string}
+      - {name: role, label: Rol, type: string}
+      - {name: cover, label: Portada, type: file, required: true}
+      - {name: gallery, label: Imágenes y videos, type: file, list: true}
+      - {name: youtube, label: "Videos de YouTube (pegar el enlace)", type: string, list: true}
+      - {name: desc_es, label: Concepto (ES), type: text}
+      - {name: desc_en, label: Concepto (EN), type: text}
+      - {name: process, label: Proceso, type: text}
+      - {name: technical, label: Desarrollo técnico, type: text}
+      - {name: results, label: Resultados, type: text}
