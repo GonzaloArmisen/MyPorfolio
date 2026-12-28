@@ -447,3 +447,7 @@ body{transition:background .4s}body.tinted{background:var(--pbg);color:var(--pfg
 .project .media{max-width:1650px;margin:auto}
 .project .media img,.project .media video,.project .media iframe{display:block;width:100%;aspect-ratio:1650/680;height:auto;object-fit:cover;border:0;margin:0 0 .5rem}
 .project .media video{object-fit:contain;background:#000}
+
+.home-hero{background:#fff url("../Logos/Background.png") center/cover no-repeat}
+.play-head{text-align:center;padding-top:8rem;padding-bottom:2rem}.play-head .section-title{margin-bottom:1rem}.play-head p{max-width:52ch;margin:auto;line-height:1.7}
+.project .tile img,.project .tile video{margin:0;height:100%}
