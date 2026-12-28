@@ -453,3 +453,13 @@ body{transition:background .4s}body.tinted{background:var(--pbg);color:var(--pfg
 .project .tile img,.project .tile video{margin:0;height:100%}
 .brands .clients-list{gap:3.5rem 2rem}.brands .clients-list img{width:150px;height:100px;padding:0;object-fit:contain}
 @media(max-width:600px){.brands .clients-list{gap:2rem 1rem}.brands .clients-list img{width:28%;height:70px;padding:0}}
+/* Tamaño óptico de cada logo: subir o bajar el número para ajustar */
+.brands img[alt="logo-01"]{transform:scale(.9)}
+.brands img[alt="logo-09"]{transform:scale(1)}
+.brands img[alt="logo-02"]{transform:scale(.76)}
+.brands img[alt="logo-03"]{transform:scale(.95)}
+.brands img[alt="logo-04"]{transform:scale(.75)}
+.brands img[alt="logo-05"]{transform:scale(1.1)}
+.brands img[alt="logo-06"]{transform:scale(.95)}
+.brands img[alt="logo-07"]{transform:scale(1)}
+.brands img[alt="logo-08"]{transform:scale(.9)}
