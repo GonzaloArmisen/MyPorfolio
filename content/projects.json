@@ -191,9 +191,15 @@
   "section": "playground",
   "cover": "Trabajos/VELEZ X BZRP.png",
   "gallery": [
-   "Trabajos/VELEZ X BZRP.png"
+   "Trabajos/Velez_BZRP_360.mp4",
+   "Trabajos/Velez_BZRP_1.webp",
+   "Trabajos/Velez_BZRP_2.webp"
   ],
-  "category": "Football / Concept"
+  "category": "Football / Concept",
+  "color": "#ffffff",
+  "layout": "pairs",
+  "desc_en": "3D Clothes Representation - Bizarrap Coachella 2024 Vélez Sarsfield Jersey",
+  "desc_es": "Representación de indumentaria 3D - Bizarrap Coachella 2024, camiseta Vélez Sarsfield"
  },
  {
   "title": "UAR Boots — Los Pumas",
@@ -206,14 +212,19 @@
   "category": "Rugby / Footwear"
  },
  {
-  "title": "DUKO — Indumentaria Urbana",
+  "title": "Duki 3D Clothes Simulation",
   "slug": "duko-indumentaria-urbana",
   "section": "playground",
   "cover": "Trabajos/dukopres2.png",
   "gallery": [
-   "Trabajos/dukopres2.png"
+   "Trabajos/dukopres2.png",
+   "Trabajos/Duki_Bust.webp"
   ],
-  "category": "Urban / Lifestyle"
+  "category": "Urban / Lifestyle",
+  "color": "#ffffff",
+  "layout": "pairs",
+  "desc_es": "Usando Blender y Marvelous Designer recreé uno de los outfits usados por Duki en el videoclip de Givenchy.",
+  "desc_en": "Using Blender and Marvelous Designer I recreated one of Duki’s outfits used in the Givenchy music video."
  },
  {
   "title": "CACT.US JACK × NIKE",
@@ -223,16 +234,25 @@
   "gallery": [
    "Trabajos/cactusrender2.png"
   ],
-  "category": "Collaboration / Concept"
+  "category": "Collaboration / Concept",
+  "color": "#ffffff",
+  "big": true
  },
  {
-  "title": "LOBO — Prematch",
+  "title": "Camiseta GELP - Fantasy",
   "slug": "lobo-prematch",
   "section": "playground",
   "cover": "Trabajos/GELP PREMATCH.png",
   "gallery": [
-   "Trabajos/GELP PREMATCH.png"
+   "Trabajos/GELP_titular.webp",
+   "Trabajos/GELP_alternativa.webp",
+   "Trabajos/GELP_prematch1.webp",
+   "Trabajos/GELP_prematch2.webp"
   ],
-  "category": "Fútbol / Prematch"
+  "category": "Fútbol / Prematch",
+  "color": "#ffffff",
+  "layout": "pairs",
+  "desc_es": "Diseño conceptual indumentaria Club Gimnasia y Esgrima La Plata\n\nTITULAR / ALTERNATIVA / PRE-MATCH",
+  "desc_en": "Concept apparel design for Club Gimnasia y Esgrima La Plata\n\nHOME / ALTERNATE / PRE-MATCH"
  }
 ]
