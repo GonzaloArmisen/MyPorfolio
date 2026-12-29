@@ -29,7 +29,7 @@ def grid(sec,R,minimum=0):
     t=[f'<a class="tile" href="{R}work/{p["slug"]}/">{media(p["cover"],R,p["title"],"muted loop autoplay")}<span>{tr("strong",p,"title")}<em>{e(" - ".join(str(p[k]) for k in ("company","year") if p.get(k)))}</em>{tr("small",p,"role")}</span></a>' for p in P if p['section']==sec]
     return '<div class="grid">'+''.join(t)+'<div class="tile empty"><b data-en="Coming soon">Próximamente</b></div>'*max(0,minimum-len(t))+'</div>'
 brands=re.search(r'<section class="brands">.*?</section>',open('content/pages/about.html',encoding='utf-8').read(),re.S).group(0)
-page('','Gonzalo Armisén — Portfolio','<div class="home-hero"><h1>Multidisciplinary Industrial Designer specialized in sportswear, apparel development and creative direction.</h1><a href="#work" class="down" aria-label="View projects"><svg viewBox="0 0 44 24" width="44" height="24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M1 1l21 21L43 1"/></svg></a></div><div id="work">'+grid('work','',9)+'</div>'+brands,'',True)
+page('','Gonzalo Armisén — Portfolio','<div class="home-hero"><h1>Industrial Designer specialized in sportswear, apparel development and creative direction.</h1><a href="#work" class="down" aria-label="View projects"><svg viewBox="0 0 44 24" width="44" height="24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M1 1l21 21L43 1"/></svg></a></div><div id="work">'+grid('work','',9)+'</div>'+brands,'',True)
 page('playground','Playground — Gonzalo Armisén','<section class="play-head"><h2 class="section-title">Playground</h2><p data-en="Some of the projects I make as a hobby, to experiment with new tools.">Algunos trabajos que hago por hobby para experimentar con nuevas herramientas.</p></section>'+grid('playground','../'),'../')
 for n,h in NAV[2:]:
     k=h.strip('/'); body=open(f'content/pages/{k}.html',encoding='utf-8').read()
@@ -37,7 +37,7 @@ for n,h in NAV[2:]:
     page(k,n+' — Gonzalo Armisén',body,'../')
 for p in P:
     R='../../'
-    b=f'<article class="project" data-color="{e(p.get("color") or "")}" data-fallback="{e(p.get("fallback") or "")}"><header>{tr("h1",p,"title")}<p class="meta">{e(" - ".join(str(p[k]) for k in ("company","year") if p.get(k)))}<br>{tr("span",p,"role")}</p>'
+    b=f'<article class="project{" play" if p["section"]=="playground" else ""}" data-color="{e(p.get("color") or "")}" data-fallback="{e(p.get("fallback") or "")}"><header>{tr("h1",p,"title")}<p class="meta">{e(" - ".join(str(p[k]) for k in ("company","year") if p.get(k)))}<br>{tr("span",p,"role")}</p>'
     if p.get('desc_es'): b+=f'<p data-en="{e(p.get("desc_en") or p["desc_es"])}">{e(p["desc_es"])}</p>'
     b+='</header><div class="media">'+''.join(media(m,R,p['title'],'muted loop autoplay controls') for m in p.get('gallery') or [p['cover']])+''.join(youtube(u,p['title']) for u in p.get('youtube') or [])+'</div>'
     for f,t,en in [('process','Proceso de diseño','Design process'),('technical','Desarrollo técnico','Technical development'),('results','Resultados','Results')]:
