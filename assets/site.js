@@ -204,6 +204,7 @@ document.querySelectorAll('.carousel').forEach(c=>{const t=c.querySelector('.tra
 const at=()=>Math.round(t.scrollLeft/t.clientWidth),show=()=>out.textContent=(at()+1)+' / '+n,go=d=>t.scrollTo({left:((at()+d+n)%n)*t.clientWidth,behavior:'smooth'});
 c.querySelector('.prev').onclick=()=>go(-1);c.querySelector('.next').onclick=()=>go(1);t.addEventListener('scroll',show,{passive:true});show();
 t.querySelectorAll('img').forEach(img=>img.onclick=()=>zoom(img))});
+document.querySelectorAll('.project.play .duo img').forEach(img=>img.onclick=()=>zoom(img));
 function zoom(img){const box=document.createElement('div');box.className='zoombox';
 const big=new Image();big.src=img.src;big.alt=img.alt;const x=document.createElement('button');x.textContent='×';x.setAttribute('aria-label','Close');
 const close=()=>{box.remove();x.remove();removeEventListener('keydown',key);document.body.style.overflow=''},key=e=>{if(e.key==='Escape')close()};
