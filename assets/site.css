@@ -516,3 +516,11 @@ nav .nav-logo{font-size:1.45rem}
 
 .tile[href$="work/pumas-gala-home/"] strong{white-space:pre-line}
 @media(hover:hover){.tile[href$="work/pumas-gala-home/"] span{padding:0 6%}}
+
+/* Trabajos: imágenes y videos completos, en una columna centrada */
+.project:not(.play) .media{max-width:1000px;padding:0 1rem}
+.project:not(.play) .media img,.project:not(.play) .media video{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;background:none;margin:0 0 .75rem}
+.project:not(.play) .media .row{display:flex;gap:.75rem;margin-bottom:.75rem;align-items:flex-start}
+.project:not(.play) .media .row>*{flex:1 1 0;width:0;min-width:0;margin:0}
+.project:not(.play) .media .row>video.tall:only-child{flex:0 1 490px!important;width:100%;margin:0 auto}
+@media(max-width:600px){.project:not(.play) .media .row{flex-direction:column}.project:not(.play) .media .row>*{flex:none!important;width:100%}}

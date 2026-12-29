@@ -214,3 +214,7 @@ big.onclick=e=>{const r=big.getBoundingClientRect(),fx=(e.clientX-r.left)/r.widt
 if(box.classList.toggle('on')){box.scrollLeft=fx*big.offsetWidth-box.clientWidth/2;box.scrollTop=fy*big.offsetHeight-box.clientHeight/2}};
 x.onclick=close;box.onclick=e=>{if(e.target===box)close()};addEventListener('keydown',key);
 box.append(big);document.body.append(box,x);document.body.style.overflow='hidden'}
+
+/* Trabajos: cada fila reparte el ancho para que todo quede a la misma altura y sin recortes */
+document.querySelectorAll('.project:not(.play) .media .row>*').forEach(el=>{const v=el.tagName==='VIDEO',fit=()=>{const w=v?el.videoWidth:el.naturalWidth,h=v?el.videoHeight:el.naturalHeight;if(w&&h){el.style.flexGrow=w/h;el.classList.toggle('tall',h>w)}};
+if(v?el.readyState>0:el.complete)fit();else el.addEventListener(v?'loadedmetadata':'load',fit)});
