@@ -16,6 +16,13 @@ def tr(tag,p,k):
     return f'<{tag}{a}>{e(es or en)}</{tag}>'
 def shots(p,R):
     m=[media(x,R,p['title'],'muted loop autoplay controls') for x in p.get('gallery') or [p['cover']]]
+    if p.get('layout')=='pairs':
+        out=''; row=[]
+        for x in m+['']:
+            if x.startswith('<img'): row.append(x)
+            if row and (len(row)==2 or not x.startswith('<img')): out+=f'<div class="duo">{"".join(row)}</div>'; row=[]
+            if x.startswith('<video'): out+=x
+        return out
     if p['section']!='playground' or len(m)<3: return ''.join(m)
     slides=''.join(f'<div class="slide">{x}</div>' for x in m[2:])
     return f'<div class="duo">{"".join(m[:2])}</div><div class="carousel"><div class="track">{slides}</div><button class="prev" aria-label="Previous">‹</button><button class="next" aria-label="Next">›</button><p class="count"></p></div>'
@@ -42,7 +49,7 @@ for n,h in NAV[2:]:
     page(k,n+' — Gonzalo Armisén',body,'../')
 for p in P:
     R='../../'
-    b=f'<article class="project{" play" if p["section"]=="playground" else ""}" data-color="{e(p.get("color") or "")}" data-fallback="{e(p.get("fallback") or "")}"><header>{tr("h1",p,"title")}<p class="meta">{e(" - ".join(str(p[k]) for k in ("company","year") if p.get(k)))}<br>{tr("span",p,"role")}</p>'
+    b=f'<article class="project{(" play big" if p.get("big") else " play") if p["section"]=="playground" else ""}" data-color="{e(p.get("color") or "")}" data-fallback="{e(p.get("fallback") or "")}"><header>{tr("h1",p,"title")}<p class="meta">{e(" - ".join(str(p[k]) for k in ("company","year") if p.get(k)))}<br>{tr("span",p,"role")}</p>'
     if p.get('desc_es'): b+=f'<p data-en="{e(p.get("desc_en") or p["desc_es"])}">{e(p["desc_es"])}</p>'
     b+='</header><div class="media">'+shots(p,R)+''.join(youtube(u,p['title']) for u in p.get('youtube') or [])+'</div>'
     for f,t,en in [('process','Proceso de diseño','Design process'),('technical','Desarrollo técnico','Technical development'),('results','Resultados','Results')]:
