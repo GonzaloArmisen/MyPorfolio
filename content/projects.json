@@ -1,6 +1,6 @@
 [
  {
-  "title": "PUMAS GALA HOME",
+  "title": "PRESENTATION CAMPAIGN — PUMAS HOME JERSEY",
   "slug": "pumas-gala-home",
   "section": "work",
   "cover": "Trabajos/Miniatura_1.jpg",
@@ -10,10 +10,10 @@
   "company": "Le Coq Sportif",
   "category": "Teamwear / Rugby",
   "year": "2026",
-  "role": "Dirección creativa y diseño de piezas gráficas"
+  "role": "Creative Direction · Graphic Design"
  },
  {
-  "title": "CARC — LA PIEL DEL GIGANTE — CAMISETA ALTERNATIVA 2",
+  "title": "THE SKIN OF THE GIANT — CARC ALTERNATE JERSEY 2",
   "slug": "carc-la-piel-del-gigante",
   "section": "work",
   "cover": "Trabajos/Miniatura_2.jpg",
@@ -23,10 +23,10 @@
   "company": "Le Coq Sportif",
   "category": "Teamwear / Football",
   "year": "2026",
-  "role": "Dirección creativa, diseño de piezas gráficas y diseño de producto"
+  "role": "Product Design · Creative Direction · Graphic Design"
  },
  {
-  "title": "KIT OFICIAL TALLERES DE CÓRDOBA 2026 — CAMISETA ALTERNATIVA 2",
+  "title": "THE GAME IS ON FIRE — CAT ALTERNATE JERSEY 2",
   "slug": "kit-oficial-talleres-de-cordoba-2026-camiseta-alternativa-2",
   "section": "work",
   "cover": "Trabajos/Miniatura_3.jpg",
@@ -42,10 +42,10 @@
   "category": "Teamwear / Football",
   "year": "2026",
   "company": "Le Coq Sportif",
-  "role": "Product Designer"
+  "role": "Product Design"
  },
  {
-  "title": "KIT OFICIAL TALLERES DE CÓRDOBA 2026 — CAMISETA TITULAR",
+  "title": "MY LIFE IN BLUE AND WHITE AND BLUE — CAT HOME JERSEY",
   "slug": "kit-oficial-talleres-de-cordoba-2026-camiseta-titular",
   "section": "work",
   "cover": "Trabajos/Miniatura_4.jpg",
@@ -60,10 +60,10 @@
   "category": "Teamwear / Football",
   "year": "2026",
   "company": "Le Coq Sportif",
-  "role": "Product Designer"
+  "role": "Product Design"
  },
  {
-  "title": "CARC — SOS PARTE DEL GIGANTE",
+  "title": "YOU ARE PART OF THE GIANT — CARC ALTERNATE JERSEY 2",
   "slug": "carc-sos-parte-del-gigante",
   "section": "work",
   "cover": "Trabajos/Miniatura_5.jpg",
@@ -72,10 +72,11 @@
   ],
   "company": "Le Coq Sportif",
   "category": "Teamwear / Football",
-  "year": "2026"
+  "year": "2026",
+  "role": "Product Design"
  },
  {
-  "title": "CÁPSULA — 'LA ESTRELLA SOS VOS' TALLERES DE CÓRDOBA",
+  "title": "YOU ARE THE STAR — CAT SPECIAL EDITION JERSEY",
   "slug": "capsula-la-estrella-sos-vos-talleres-de-cordoba",
   "section": "work",
   "cover": "Trabajos/Miniatura_6.jpg",
@@ -90,7 +91,7 @@
   ],
   "category": "Teamwear / Football",
   "year": "2025",
-  "role": "Product Designer",
+  "role": "Product Design",
   "desc_es": "Esta colección, titulada 'La estrella sos vos', conmemora la obtención de un nuevo título, pero con un enfoque especial: el logro no pertenece solo a los once jugadores en cancha, sino a cada persona que se sacrifica por alentar al club en todo momento.",
   "desc_en": "This collection, titled 'La estrella sos vos' (The star is you), commemorates a new championship title with a special focus: the achievement belongs not only to the eleven players on the pitch, but to every person who sacrifices to support the club at all times.",
   "process": "Para este diseño, resignificamos los tradicionales bastones de Talleres de Córdoba, haciéndolos más finos y combinándolos con un azul profundo 'noche' vistiendolos de gala. El escudo se aplicó como una placa plateada en el pecho, un galardón que queda impreso para siempre en la camiseta.",
@@ -98,7 +99,7 @@
   "fallback": "#0f1a3a"
  },
  {
-  "title": "CÁPSULA LIFESTYLE — 'LA ESTRELLA SOS VOS' TALLERES DE CÓRDOBA",
+  "title": "YOU ARE THE STAR — CAT LIFESTYLE CAPSULE",
   "slug": "capsula-lifestyle-la-estrella-sos-vos-talleres-de-cordoba",
   "section": "work",
   "cover": "Trabajos/Miniatura_7.jpg",
@@ -113,14 +114,14 @@
   ],
   "category": "Lifestyle Apparel",
   "year": "2025",
-  "role": "Product Designer",
+  "role": "Product Design",
   "desc_es": "La cápsula 'La estrella sos vos' no se limitó a la indumentaria deportiva: también tuvo su línea Lifestyle. Una colección de prendas de uso cotidiano que lleva el espíritu del título y la identidad de Talleres de Córdoba al día a día del hincha. Diseño que celebra el logro colectivo más allá del partido.",
   "desc_en": "The 'La estrella sos vos' capsule extended beyond sportswear into a Lifestyle line — a collection of everyday garments that brings the spirit of the championship and Talleres de Córdoba's identity into the fan's daily life. Design that celebrates a collective achievement beyond the match.",
   "company": "Le Coq Sportif",
   "fallback": "#0f1a3a"
  },
  {
-  "title": "PAMPAS XV — CCC Rugby",
+  "title": "PAMPAS HOME & AWAY JERSEY — 2024 SEASON",
   "slug": "pampas-xv-ccc-rugby",
   "section": "work",
   "cover": "Trabajos/Miniatura_8.jpg",
@@ -128,19 +129,22 @@
    "Trabajos/Rugby_CCC_Pampas.png"
   ],
   "category": "Rugby / Teamwear",
-  "company": "Canterbury"
+  "company": "Canterbury Arg",
+  "year": "2024",
+  "role": "Product Design"
  },
  {
-  "title": "CANTERBURY — CLUBES DE RUGBY",
+  "title": "CCC CLUB JERSEYS",
   "slug": "canterbury-clubes-de-rugby",
   "section": "work",
   "cover": "Trabajos/Miniatura_9.jpg",
   "gallery": [
    "Trabajos/Miniatura_9.jpg"
   ],
-  "company": "Canterbury",
+  "company": "Canterbury Arg",
   "category": "Rugby / Teamwear",
-  "year": "2017–2025"
+  "year": "2017/2025",
+  "role": "Product Design"
  },
  {
   "title": "VÉLEZ × BZRP",
