@@ -164,9 +164,9 @@ const extra={
   "Software",
   "Software"
  ],
- "Multidisciplinary Industrial Designer specialized in sportswear, apparel development and creative direction.": [
-  "Multidisciplinary Industrial Designer specialized in sportswear, apparel development and creative direction.",
-  "Diseñador industrial multidisciplinario especializado en indumentaria deportiva, desarrollo de prendas y dirección creativa."
+ "Industrial Designer specialized in sportswear, apparel development and creative direction.": [
+  "Industrial Designer specialized in sportswear, apparel development and creative direction.",
+  "Diseñador industrial especializado en indumentaria deportiva, desarrollo de prendas y dirección creativa."
  ]
 };
 const texts=[];
