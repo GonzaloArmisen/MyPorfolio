@@ -1,9 +1,84 @@
 [
  {
+  "title": "PUMAS GALA HOME",
+  "slug": "pumas-gala-home",
+  "section": "work",
+  "cover": "Trabajos/Miniatura_1.jpg",
+  "gallery": [
+   "Trabajos/Miniatura_1.jpg"
+  ],
+  "company": "Le Coq Sportif",
+  "category": "Teamwear / Rugby",
+  "year": "2026",
+  "role": "Dirección creativa y diseño de piezas gráficas"
+ },
+ {
+  "title": "CARC — LA PIEL DEL GIGANTE — CAMISETA ALTERNATIVA 2",
+  "slug": "carc-la-piel-del-gigante",
+  "section": "work",
+  "cover": "Trabajos/Miniatura_2.jpg",
+  "gallery": [
+   "Trabajos/Miniatura_2.jpg"
+  ],
+  "company": "Le Coq Sportif",
+  "category": "Teamwear / Football",
+  "year": "2026",
+  "role": "Dirección creativa, diseño de piezas gráficas y diseño de producto"
+ },
+ {
+  "title": "KIT OFICIAL TALLERES DE CÓRDOBA 2026 — CAMISETA ALTERNATIVA 2",
+  "slug": "kit-oficial-talleres-de-cordoba-2026-camiseta-alternativa-2",
+  "section": "work",
+  "cover": "Trabajos/Miniatura_3.jpg",
+  "gallery": [
+   "Trabajos/CAT - ALT 2 2026.jpg",
+   "Trabajos/CAT - ALT 2 2026 PROMO.mp4",
+   "Trabajos/CAT - ALT 2 2026 1.jpg",
+   "Trabajos/CAT - ALT 2 2026 2.jpg",
+   "Trabajos/CAT - ALT 2 2026 3.jpg",
+   "Trabajos/CAT - ALT 2 2026 DET.mp4",
+   "Trabajos/CAT - ALT 2 2026 4.jpg"
+  ],
+  "category": "Teamwear / Football",
+  "year": "2026",
+  "company": "Le Coq Sportif",
+  "role": "Product Designer"
+ },
+ {
+  "title": "KIT OFICIAL TALLERES DE CÓRDOBA 2026 — CAMISETA TITULAR",
+  "slug": "kit-oficial-talleres-de-cordoba-2026-camiseta-titular",
+  "section": "work",
+  "cover": "Trabajos/Miniatura_4.jpg",
+  "gallery": [
+   "Trabajos/CAT - TIT 2026.jpg",
+   "Trabajos/CAT - TIT 2026 PROMO.mp4",
+   "Trabajos/CAT - TIT 2026 1.jpg",
+   "Trabajos/CAT - TIT 2026 2.jpg",
+   "Trabajos/CAT - TIT 2026 3.jpg",
+   "Trabajos/CAT - TIT 2026 4.jpg"
+  ],
+  "category": "Teamwear / Football",
+  "year": "2026",
+  "company": "Le Coq Sportif",
+  "role": "Product Designer"
+ },
+ {
+  "title": "CARC — SOS PARTE DEL GIGANTE",
+  "slug": "carc-sos-parte-del-gigante",
+  "section": "work",
+  "cover": "Trabajos/Miniatura_5.jpg",
+  "gallery": [
+   "Trabajos/Miniatura_5.jpg"
+  ],
+  "company": "Le Coq Sportif",
+  "category": "Teamwear / Football",
+  "year": "2026"
+ },
+ {
   "title": "CÁPSULA — 'LA ESTRELLA SOS VOS' TALLERES DE CÓRDOBA",
   "slug": "capsula-la-estrella-sos-vos-talleres-de-cordoba",
   "section": "work",
-  "cover": "Trabajos/CAT - ESTRELLAS.jpg",
+  "cover": "Trabajos/Miniatura_6.jpg",
   "gallery": [
    "Trabajos/CAT - ESTRELLAS.jpg",
    "Trabajos/CAT - ESTRELLAS PUBLI.mp4",
@@ -23,47 +98,10 @@
   "fallback": "#0f1a3a"
  },
  {
-  "title": "KIT OFICIAL TALLERES DE CÓRDOBA 2026 — CAMISETA TITULAR",
-  "slug": "kit-oficial-talleres-de-cordoba-2026-camiseta-titular",
-  "section": "work",
-  "cover": "Trabajos/CAT - TIT 2026.jpg",
-  "gallery": [
-   "Trabajos/CAT - TIT 2026.jpg",
-   "Trabajos/CAT - TIT 2026 PROMO.mp4",
-   "Trabajos/CAT - TIT 2026 1.jpg",
-   "Trabajos/CAT - TIT 2026 2.jpg",
-   "Trabajos/CAT - TIT 2026 3.jpg",
-   "Trabajos/CAT - TIT 2026 4.jpg"
-  ],
-  "category": "Teamwear / Football",
-  "year": "2026",
-  "company": "Le Coq Sportif",
-  "role": "Product Designer"
- },
- {
-  "title": "KIT OFICIAL TALLERES DE CÓRDOBA 2026 — CAMISETA ALTERNATIVA 2",
-  "slug": "kit-oficial-talleres-de-cordoba-2026-camiseta-alternativa-2",
-  "section": "work",
-  "cover": "Trabajos/CAT - ALT 2 2026.jpg",
-  "gallery": [
-   "Trabajos/CAT - ALT 2 2026.jpg",
-   "Trabajos/CAT - ALT 2 2026 PROMO.mp4",
-   "Trabajos/CAT - ALT 2 2026 1.jpg",
-   "Trabajos/CAT - ALT 2 2026 2.jpg",
-   "Trabajos/CAT - ALT 2 2026 3.jpg",
-   "Trabajos/CAT - ALT 2 2026 DET.mp4",
-   "Trabajos/CAT - ALT 2 2026 4.jpg"
-  ],
-  "category": "Teamwear / Football",
-  "year": "2026",
-  "company": "Le Coq Sportif",
-  "role": "Product Designer"
- },
- {
   "title": "CÁPSULA LIFESTYLE — 'LA ESTRELLA SOS VOS' TALLERES DE CÓRDOBA",
   "slug": "capsula-lifestyle-la-estrella-sos-vos-talleres-de-cordoba",
   "section": "work",
-  "cover": "Trabajos/CAT - ESTRELLAS LIFESTYLE 1.jpg",
+  "cover": "Trabajos/Miniatura_7.jpg",
   "gallery": [
    "Trabajos/CAT - ESTRELLAS LIFESTYLE PROMO.mp4",
    "Trabajos/CAT - ESTRELLAS LIFESTYLE 1.jpg",
@@ -82,6 +120,29 @@
   "fallback": "#0f1a3a"
  },
  {
+  "title": "PAMPAS XV — CCC Rugby",
+  "slug": "pampas-xv-ccc-rugby",
+  "section": "work",
+  "cover": "Trabajos/Miniatura_8.jpg",
+  "gallery": [
+   "Trabajos/Rugby_CCC_Pampas.png"
+  ],
+  "category": "Rugby / Teamwear",
+  "company": "Canterbury"
+ },
+ {
+  "title": "CANTERBURY — CLUBES DE RUGBY",
+  "slug": "canterbury-clubes-de-rugby",
+  "section": "work",
+  "cover": "Trabajos/Miniatura_9.jpg",
+  "gallery": [
+   "Trabajos/Miniatura_9.jpg"
+  ],
+  "company": "Canterbury",
+  "category": "Rugby / Teamwear",
+  "year": "2017–2025"
+ },
+ {
   "title": "VÉLEZ × BZRP",
   "slug": "velez-bzrp",
   "section": "playground",
@@ -90,16 +151,6 @@
    "Trabajos/VELEZ X BZRP.png"
   ],
   "category": "Football / Concept"
- },
- {
-  "title": "PAMPAS XV — CCC Rugby",
-  "slug": "pampas-xv-ccc-rugby",
-  "section": "playground",
-  "cover": "Trabajos/Rugby_CCC_Pampas.png",
-  "gallery": [
-   "Trabajos/Rugby_CCC_Pampas.png"
-  ],
-  "category": "Rugby / Teamwear"
  },
  {
   "title": "UAR Boots — Los Pumas",
