@@ -35,12 +35,12 @@
   "section": "work",
   "cover": "Trabajos/Miniatura_3.jpg",
   "gallery": [
-   "Trabajos/CAT - ALT 2 2026.jpg",
    "Trabajos/CAT - ALT 2 2026 PROMO.mp4",
-   "Trabajos/CAT - ALT 2 2026 1.jpg",
-   "Trabajos/CAT - ALT 2 2026 2.jpg",
-   "Trabajos/CAT - ALT 2 2026 3.jpg",
+   "Trabajos/CAT - ALT 2 2026.jpg",
    "Trabajos/CAT - ALT 2 2026 DET.mp4",
+   "Trabajos/CAT - ALT 2 2026 2.jpg",
+   "Trabajos/CAT - ALT 2 2026 1.jpg",
+   "Trabajos/CAT - ALT 2 2026 3.jpg",
    "Trabajos/CAT - ALT 2 2026 4.jpg"
   ],
   "category": "Teamwear / Football",
@@ -48,7 +48,12 @@
   "company": "Le Coq Sportif",
   "role": "Product Design",
   "title_es": "ARDE EL JUEGO — CAMISETA CAT ALTERNATIVA 2",
-  "role_es": "Diseño de producto"
+  "role_es": "Diseño de producto",
+  "rows": [
+   1,
+   3,
+   3
+  ]
  },
  {
   "title": "MY LIFE IN BLUE AND WHITE AND BLUE — CAT HOME JERSEY",
@@ -59,8 +64,8 @@
    "Trabajos/CAT - TIT 2026.jpg",
    "Trabajos/CAT - TIT 2026 PROMO.mp4",
    "Trabajos/CAT - TIT 2026 1.jpg",
-   "Trabajos/CAT - TIT 2026 2.jpg",
    "Trabajos/CAT - TIT 2026 3.jpg",
+   "Trabajos/CAT - TIT 2026 2.jpg",
    "Trabajos/CAT - TIT 2026 4.jpg"
   ],
   "category": "Teamwear / Football",
@@ -68,7 +73,12 @@
   "company": "Le Coq Sportif",
   "role": "Product Design",
   "title_es": "MI VIDA EN AZUL BLANCO Y AZUL — CAMISETA CAT TITULAR",
-  "role_es": "Diseño de producto"
+  "role_es": "Diseño de producto",
+  "rows": [
+   2,
+   2,
+   2
+  ]
  },
  {
   "title": "YOU ARE PART OF THE GIANT — CARC AWAY JERSEY",
@@ -107,7 +117,12 @@
   "process": "Para este diseño, resignificamos los tradicionales bastones de Talleres de Córdoba, haciéndolos más finos y combinándolos con un azul profundo 'noche' vistiendolos de gala. El escudo se aplicó como una placa plateada en el pecho, un galardón que queda impreso para siempre en la camiseta.",
   "company": "Le Coq Sportif",
   "title_es": "LA ESTRELLA SOS VOS — CAMISETA CAT EDICIÓN ESPECIAL",
-  "role_es": "Diseño de producto"
+  "role_es": "Diseño de producto",
+  "rows": [
+   3,
+   2,
+   2
+  ]
  },
  {
   "title": "YOU ARE THE STAR — CAT LIFESTYLE CAPSULE",
@@ -130,7 +145,13 @@
   "desc_en": "The 'La estrella sos vos' capsule extended beyond sportswear into a Lifestyle line — a collection of everyday garments that brings the spirit of the championship and Talleres de Córdoba's identity into the fan's daily life. Design that celebrates a collective achievement beyond the match.",
   "company": "Le Coq Sportif",
   "title_es": "LA ESTRELLA SOS VOS — CÁPSULA CAT LIFESTYLE",
-  "role_es": "Diseño de producto"
+  "role_es": "Diseño de producto",
+  "rows": [
+   1,
+   2,
+   2,
+   2
+  ]
  },
  {
   "title": "PAMPAS HOME & AWAY JERSEY — 2024 SEASON",
