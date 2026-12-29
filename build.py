@@ -14,6 +14,11 @@ def tr(tag,p,k):
     es=p.get(k+'_es'); en=p.get(k) or ''
     a=f' data-en="{e(en)}"' if es else ''
     return f'<{tag}{a}>{e(es or en)}</{tag}>'
+def shots(p,R):
+    m=[media(x,R,p['title'],'muted loop autoplay controls') for x in p.get('gallery') or [p['cover']]]
+    if p['section']!='playground' or len(m)<3: return ''.join(m)
+    slides=''.join(f'<div class="slide">{x}</div>' for x in m[2:])
+    return f'<div class="duo">{"".join(m[:2])}</div><div class="carousel"><div class="track">{slides}</div><button class="prev" aria-label="Previous">‹</button><button class="next" aria-label="Next">›</button><p class="count"></p></div>'
 def youtube(url,title):
     m=re.search(r'(?:youtu\.be/|[?&]v=|/shorts/|/embed/|/live/)([\w-]{11})',url or '')
     if not m: print('Enlace de YouTube no reconocido:',url); return ''
@@ -39,7 +44,7 @@ for p in P:
     R='../../'
     b=f'<article class="project{" play" if p["section"]=="playground" else ""}" data-color="{e(p.get("color") or "")}" data-fallback="{e(p.get("fallback") or "")}"><header>{tr("h1",p,"title")}<p class="meta">{e(" - ".join(str(p[k]) for k in ("company","year") if p.get(k)))}<br>{tr("span",p,"role")}</p>'
     if p.get('desc_es'): b+=f'<p data-en="{e(p.get("desc_en") or p["desc_es"])}">{e(p["desc_es"])}</p>'
-    b+='</header><div class="media">'+''.join(media(m,R,p['title'],'muted loop autoplay controls') for m in p.get('gallery') or [p['cover']])+''.join(youtube(u,p['title']) for u in p.get('youtube') or [])+'</div>'
+    b+='</header><div class="media">'+shots(p,R)+''.join(youtube(u,p['title']) for u in p.get('youtube') or [])+'</div>'
     for f,t,en in [('process','Proceso de diseño','Design process'),('technical','Desarrollo técnico','Technical development'),('results','Resultados','Results')]:
         if p.get(f): b+=f'<div class="text"><h2 data-en="{en}">{t}</h2><p>{e(p[f])}</p></div>'
     more=[q for q in P if q['section']==p['section'] and q is not p]
