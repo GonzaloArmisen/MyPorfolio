@@ -471,7 +471,6 @@ body{transition:background .4s}body.tinted{background:var(--pbg);color:var(--pfg
 /* Título principal más chico en español */
 html[lang="es"] .home-hero h1{font-size:clamp(1.6rem,3.5vw,3.2rem)}
 /* Pumas Gala: la camiseta entra en una sola línea */
-.tile[href$="work/pumas-gala-home/"] strong{font-size:clamp(1.3rem,6.4cqw,2.5rem)}
 
 /* Páginas de Playground: título y texto centrados, imágenes completas en el centro */
 .project.play header{max-width:760px;margin:0 auto 3rem;text-align:center}
@@ -514,5 +513,6 @@ html[lang="es"] .home-hero h1{font-size:clamp(1.6rem,3.5vw,3.2rem)}
 /* Nombre más grande en la barra superior */
 nav .nav-logo{font-size:1.45rem}
 /* Pumas Gala: cada frase del título en su propia línea */
+
 .tile[href$="work/pumas-gala-home/"] strong{white-space:pre-line}
-.tile[href$="work/pumas-gala-home/"] strong{font-size:clamp(1rem,5.1cqw,2.2rem)}
+@media(hover:hover){.tile[href$="work/pumas-gala-home/"] span{padding:0 6%}}
