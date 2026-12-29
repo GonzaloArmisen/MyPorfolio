@@ -106,7 +106,6 @@
   "desc_en": "This collection, titled 'La estrella sos vos' (The star is you), commemorates a new championship title with a special focus: the achievement belongs not only to the eleven players on the pitch, but to every person who sacrifices to support the club at all times.",
   "process": "Para este diseño, resignificamos los tradicionales bastones de Talleres de Córdoba, haciéndolos más finos y combinándolos con un azul profundo 'noche' vistiendolos de gala. El escudo se aplicó como una placa plateada en el pecho, un galardón que queda impreso para siempre en la camiseta.",
   "company": "Le Coq Sportif",
-  "fallback": "#0f1a3a",
   "title_es": "LA ESTRELLA SOS VOS — CAMISETA CAT, EDICIÓN ESPECIAL",
   "role_es": "Diseño de producto"
  },
@@ -130,7 +129,6 @@
   "desc_es": "La cápsula 'La estrella sos vos' no se limitó a la indumentaria deportiva: también tuvo su línea Lifestyle. Una colección de prendas de uso cotidiano que lleva el espíritu del título y la identidad de Talleres de Córdoba al día a día del hincha. Diseño que celebra el logro colectivo más allá del partido.",
   "desc_en": "The 'La estrella sos vos' capsule extended beyond sportswear into a Lifestyle line — a collection of everyday garments that brings the spirit of the championship and Talleres de Córdoba's identity into the fan's daily life. Design that celebrates a collective achievement beyond the match.",
   "company": "Le Coq Sportif",
-  "fallback": "#0f1a3a",
   "title_es": "LA ESTRELLA SOS VOS — CÁPSULA CAT LIFESTYLE",
   "role_es": "Diseño de producto"
  },
@@ -169,7 +167,6 @@
   "slug": "what-if-bzrp-adidas-originals",
   "section": "playground",
   "category": "Collaboration / Concept",
-  "color": "#ffffff",
   "cover": "Trabajos/BZRP_Adidas_1.jpg",
   "gallery": [
    "Trabajos/BZRP_Adidas_1.jpg",
@@ -189,39 +186,54 @@
   "title": "VÉLEZ × BZRP",
   "slug": "velez-bzrp",
   "section": "playground",
-  "cover": "Trabajos/VELEZ X BZRP.png",
+  "cover": "Trabajos/Velez_BZRP_360.mp4",
   "gallery": [
    "Trabajos/Velez_BZRP_360.mp4",
    "Trabajos/Velez_BZRP_1.webp",
    "Trabajos/Velez_BZRP_2.webp"
   ],
   "category": "Football / Concept",
-  "color": "#eeeeee",
   "layout": "pairs",
   "desc_en": "3D Clothes Representation - Bizarrap Coachella 2024 Vélez Sarsfield Jersey",
   "desc_es": "Representación de indumentaria 3D - Bizarrap Coachella 2024, camiseta Vélez Sarsfield"
  },
  {
-  "title": "UAR Boots — Los Pumas",
+  "title": "UAR RUGBY BOOT CONCEPT 2020",
   "slug": "uar-boots-los-pumas",
   "section": "playground",
   "cover": "Trabajos/UAR BOOTS.mp4",
   "gallery": [
-   "Trabajos/UAR BOOTS.mp4"
+   "Trabajos/UAR_banner.jpg",
+   "Trabajos/UAR BOOTS.mp4",
+   "Trabajos/UAR_planos.jpg",
+   "Trabajos/UAR_render_azul.jpg",
+   "Trabajos/UAR_render_celeste.jpg",
+   "Trabajos/UAR_render_duo.jpg",
+   "Trabajos/UAR_render_naranja.jpg"
   ],
-  "category": "Rugby / Footwear"
+  "category": "Rugby / Footwear",
+  "rows": [
+   1,
+   1,
+   1,
+   2,
+   2
+  ],
+  "desc_en": "Conceptual design of rugby boots for the Argentine Rugby Union (UAR) and Jaguares.\n\nA national product alternative to respond to the lack of rugby boots in the Argentine market.",
+  "desc_es": "Diseño conceptual de botines de rugby para la Unión Argentina de Rugby (UAR) y Jaguares.\n\nUna alternativa de producto nacional para responder a la falta de botines de rugby en el mercado argentino.",
+  "mid_en": "It consists of four variants representing the national team and the franchise that played Super Rugby at that time.",
+  "mid_es": "Está compuesto por cuatro variantes que representan a la selección nacional y a la franquicia que jugaba el Super Rugby en ese momento."
  },
  {
   "title": "Duki 3D Clothes Simulation",
   "slug": "duko-indumentaria-urbana",
   "section": "playground",
-  "cover": "Trabajos/dukopres2.png",
+  "cover": "Trabajos/Miniatura_Duki.jpg",
   "gallery": [
    "Trabajos/dukopres2.png",
    "Trabajos/Duki_Bust.webp"
   ],
   "category": "Urban / Lifestyle",
-  "color": "#cccccc",
   "layout": "pairs",
   "desc_es": "Usando Blender y Marvelous Designer recreé uno de los outfits usados por Duki en el videoclip de Givenchy.",
   "desc_en": "Using Blender and Marvelous Designer I recreated one of Duki’s outfits used in the Givenchy music video."
@@ -230,21 +242,26 @@
   "title": "Nike X Cactus Jack",
   "slug": "cact-us-jack-nike",
   "section": "playground",
-  "cover": "Trabajos/cactusrender2.png",
+  "cover": "Trabajos/Miniatura_Cactus.jpg",
   "gallery": [
-   "Trabajos/cactusrender2.png"
+   "Trabajos/cactusrender2.png",
+   "Trabajos/Cactus_ref_buzo.jpg",
+   "Trabajos/Cactus_ref_short.jpg"
   ],
   "category": "Collaboration / Concept",
-  "color": "#52341a",
   "big": true,
   "desc_en": "3D Cloth Simulation - Nike X Cactus Jack 2022",
-  "desc_es": "Simulación de indumentaria 3D - Nike X Cactus Jack 2022"
+  "desc_es": "Simulación de indumentaria 3D - Nike X Cactus Jack 2022",
+  "rows": [
+   1,
+   2
+  ]
  },
  {
   "title": "Camiseta GELP - Fantasy",
   "slug": "lobo-prematch",
   "section": "playground",
-  "cover": "Trabajos/GELP PREMATCH.png",
+  "cover": "Trabajos/Miniatura_GELP.jpg",
   "gallery": [
    "Trabajos/GELP_titular.webp",
    "Trabajos/GELP_alternativa.webp",
@@ -252,9 +269,8 @@
    "Trabajos/GELP_prematch2.webp"
   ],
   "category": "Fútbol / Prematch",
-  "color": "#e6e2da",
   "layout": "pairs",
-  "desc_es": "Diseño conceptual indumentaria Club Gimnasia y Esgrima La Plata\n\nTITULAR / ALTERNATIVA / PRE-MATCH",
-  "desc_en": "Concept apparel design for Club Gimnasia y Esgrima La Plata\n\nHOME / AWAY / PRE-MATCH"
+  "desc_es": "Colección de indumentaria deportiva para Club Gimnasia y Esgrima La Plata\n\nTambién conocido como “El Lobo”, es un club deportivo profesional argentino con sede en la ciudad de La Plata, provincia de Buenos Aires. Fundado en 1887 como “Club de Gimnasia y Esgrima”, es conocido principalmente por su equipo de fútbol, que actualmente juega en la primera división de la liga del fútbol argentino.\n\nTITULAR / ALTERNATIVA / PRE-MATCH",
+  "desc_en": "Sportswear collection for Club Gimnasia y Esgrima La Plata\n\nAlso known as “The Wolf”, it is an Argentine professional sports club based in the city of La Plata, Buenos Aires Province. Founded in 1887 as “Club de Gimnasia y Esgrima”, the club is mostly known for its football team, which currently plays in the first division of the Argentine football league.\n\nHOME / AWAY / PRE-MATCH"
  }
 ]
