@@ -192,7 +192,8 @@ function dominant(img){const c=document.createElement('canvas');c.width=c.height
 const d=x.getImageData(0,0,48,48).data,m={};for(let i=0;i<d.length;i+=4){if(d[i+3]<200)continue;const r=d[i],g=d[i+1],b=d[i+2],k=(r>>5)+','+(g>>5)+','+(b>>5),w=1+(Math.max(r,g,b)-Math.min(r,g,b))/60;const o=m[k]||=[0,0,0,0];o[0]+=r*w;o[1]+=g*w;o[2]+=b*w;o[3]+=w}
 const t=Object.values(m).sort((a,b)=>b[3]-a[3])[0];return'#'+t.slice(0,3).map(v=>Math.round(v/t[3]).toString(16).padStart(2,'0')).join('')}
 function tint(hex){const n=parseInt(hex.slice(1),16),l=.299*(n>>16)+.587*(n>>8&255)+.114*(n&255);document.body.style.setProperty('--pbg',hex);document.body.style.setProperty('--pfg',l>150?'#0d0d0d':'#fff');document.body.classList.add('tinted')}
-function paint(){document.body.classList.remove('tinted');const p=[...document.querySelectorAll('.project')].find(e=>!e.closest('[hidden]'));if(!p)return;
+function paint(){document.body.classList.remove('tinted');return; /* fondos siempre blancos */
+const p=[...document.querySelectorAll('.project')].find(e=>!e.closest('[hidden]'));if(!p)return;
 if(/^#[0-9a-f]{6}$/i.test(p.dataset.color))return tint(p.dataset.color);
 const img=p.querySelector('.media img'),fail=()=>p.dataset.fallback&&tint(p.dataset.fallback);if(!img)return fail();img.loading='eager';
 const go=()=>{if(p.closest('[hidden]'))return;try{tint(dominant(img))}catch(e){fail()}};
@@ -204,7 +205,8 @@ document.querySelectorAll('.carousel').forEach(c=>{const t=c.querySelector('.tra
 const at=()=>Math.round(t.scrollLeft/t.clientWidth),show=()=>out.textContent=(at()+1)+' / '+n,go=d=>t.scrollTo({left:((at()+d+n)%n)*t.clientWidth,behavior:'smooth'});
 c.querySelector('.prev').onclick=()=>go(-1);c.querySelector('.next').onclick=()=>go(1);t.addEventListener('scroll',show,{passive:true});show();
 t.querySelectorAll('img').forEach(img=>img.onclick=()=>zoom(img))});
-document.querySelectorAll('.project.play .duo img').forEach(img=>img.onclick=()=>zoom(img));
+document.querySelectorAll('.project.play .duo img,.project.play .row img').forEach(img=>{img.onclick=()=>zoom(img);
+const fit=()=>img.style.flexGrow=img.naturalWidth/img.naturalHeight;img.complete&&img.naturalWidth?fit():img.addEventListener('load',fit)});
 function zoom(img){const box=document.createElement('div');box.className='zoombox';
 const big=new Image();big.src=img.src;big.alt=img.alt;const x=document.createElement('button');x.textContent='×';x.setAttribute('aria-label','Close');
 const close=()=>{box.remove();x.remove();removeEventListener('keydown',key);document.body.style.overflow=''},key=e=>{if(e.key==='Escape')close()};
