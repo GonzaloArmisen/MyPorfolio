@@ -1,6 +1,6 @@
 [
  {
-  "title": "PRESENTATION CAMPAIGN — PUMAS HOME JERSEY",
+  "title": "AN INFINITE THANK YOU — LAUNCH CAMPAIGN, PUMAS GALA HOME JERSEY",
   "slug": "pumas-gala-home",
   "section": "work",
   "cover": "Trabajos/Miniatura_1.jpg",
@@ -10,10 +10,12 @@
   "company": "Le Coq Sportif",
   "category": "Teamwear / Rugby",
   "year": "2026",
-  "role": "Creative Direction · Graphic Design"
+  "role": "Creative Direction · Graphic Design",
+  "title_es": "UN GRACIAS INFINITO — CAMPAÑA DE LANZAMIENTO, CAMISETA HOME PUMAS GALA",
+  "role_es": "Dirección Creativa · Diseño Gráfico"
  },
  {
-  "title": "THE SKIN OF THE GIANT — CARC ALTERNATE JERSEY 2",
+  "title": "THE SKIN OF THE GIANT — CARC 3RD JERSEY",
   "slug": "carc-la-piel-del-gigante",
   "section": "work",
   "cover": "Trabajos/Miniatura_2.jpg",
@@ -23,10 +25,12 @@
   "company": "Le Coq Sportif",
   "category": "Teamwear / Football",
   "year": "2026",
-  "role": "Product Design · Creative Direction · Graphic Design"
+  "role": "Product Design · Creative Direction · Graphic Design",
+  "title_es": "LA PIEL DEL GIGANTE — CAMISETA CARC ALTERNATIVA 2",
+  "role_es": "Diseño de producto · Dirección Creativa · Diseño Gráfico"
  },
  {
-  "title": "THE GAME IS ON FIRE — CAT ALTERNATE JERSEY 2",
+  "title": "THE GAME IS ON FIRE — CAT 3RD JERSEY",
   "slug": "kit-oficial-talleres-de-cordoba-2026-camiseta-alternativa-2",
   "section": "work",
   "cover": "Trabajos/Miniatura_3.jpg",
@@ -42,7 +46,9 @@
   "category": "Teamwear / Football",
   "year": "2026",
   "company": "Le Coq Sportif",
-  "role": "Product Design"
+  "role": "Product Design",
+  "title_es": "ARDE EL JUEGO — CAMISETA CAT ALTERNATIVA 2",
+  "role_es": "Diseño de producto"
  },
  {
   "title": "MY LIFE IN BLUE AND WHITE AND BLUE — CAT HOME JERSEY",
@@ -60,10 +66,12 @@
   "category": "Teamwear / Football",
   "year": "2026",
   "company": "Le Coq Sportif",
-  "role": "Product Design"
+  "role": "Product Design",
+  "title_es": "MI VIDA EN AZUL BLANCO Y AZUL — CAMISETA CAT TITULAR",
+  "role_es": "Diseño de producto"
  },
  {
-  "title": "YOU ARE PART OF THE GIANT — CARC ALTERNATE JERSEY 2",
+  "title": "YOU ARE PART OF THE GIANT — CARC AWAY JERSEY",
   "slug": "carc-sos-parte-del-gigante",
   "section": "work",
   "cover": "Trabajos/Miniatura_5.jpg",
@@ -73,7 +81,9 @@
   "company": "Le Coq Sportif",
   "category": "Teamwear / Football",
   "year": "2026",
-  "role": "Product Design"
+  "role": "Product Design",
+  "title_es": "SOS PARTE DEL GIGANTE — CAMISETA CARC ALTERNATIVA",
+  "role_es": "Diseño de producto"
  },
  {
   "title": "YOU ARE THE STAR — CAT SPECIAL EDITION JERSEY",
@@ -96,7 +106,9 @@
   "desc_en": "This collection, titled 'La estrella sos vos' (The star is you), commemorates a new championship title with a special focus: the achievement belongs not only to the eleven players on the pitch, but to every person who sacrifices to support the club at all times.",
   "process": "Para este diseño, resignificamos los tradicionales bastones de Talleres de Córdoba, haciéndolos más finos y combinándolos con un azul profundo 'noche' vistiendolos de gala. El escudo se aplicó como una placa plateada en el pecho, un galardón que queda impreso para siempre en la camiseta.",
   "company": "Le Coq Sportif",
-  "fallback": "#0f1a3a"
+  "fallback": "#0f1a3a",
+  "title_es": "LA ESTRELLA SOS VOS — CAMISETA CAT, EDICIÓN ESPECIAL",
+  "role_es": "Diseño de producto"
  },
  {
   "title": "YOU ARE THE STAR — CAT LIFESTYLE CAPSULE",
@@ -118,7 +130,9 @@
   "desc_es": "La cápsula 'La estrella sos vos' no se limitó a la indumentaria deportiva: también tuvo su línea Lifestyle. Una colección de prendas de uso cotidiano que lleva el espíritu del título y la identidad de Talleres de Córdoba al día a día del hincha. Diseño que celebra el logro colectivo más allá del partido.",
   "desc_en": "The 'La estrella sos vos' capsule extended beyond sportswear into a Lifestyle line — a collection of everyday garments that brings the spirit of the championship and Talleres de Córdoba's identity into the fan's daily life. Design that celebrates a collective achievement beyond the match.",
   "company": "Le Coq Sportif",
-  "fallback": "#0f1a3a"
+  "fallback": "#0f1a3a",
+  "title_es": "LA ESTRELLA SOS VOS — CÁPSULA CAT LIFESTYLE",
+  "role_es": "Diseño de producto"
  },
  {
   "title": "PAMPAS HOME & AWAY JERSEY — 2024 SEASON",
@@ -131,7 +145,9 @@
   "category": "Rugby / Teamwear",
   "company": "Canterbury Arg",
   "year": "2024",
-  "role": "Product Design"
+  "role": "Product Design",
+  "title_es": "PAMPAS HOME & AWAY JERSEY — CAMISETAS TEMPORADA 2024",
+  "role_es": "Diseño de producto"
  },
  {
   "title": "CCC CLUB JERSEYS",
@@ -144,7 +160,9 @@
   "company": "Canterbury Arg",
   "category": "Rugby / Teamwear",
   "year": "2017/2025",
-  "role": "Product Design"
+  "role": "Product Design",
+  "title_es": "CCC CLUB JERSEYS",
+  "role_es": "Diseño de producto"
  },
  {
   "title": "VÉLEZ × BZRP",
