@@ -196,7 +196,7 @@
    "Trabajos/Velez_BZRP_2.webp"
   ],
   "category": "Football / Concept",
-  "color": "#ffffff",
+  "color": "#eeeeee",
   "layout": "pairs",
   "desc_en": "3D Clothes Representation - Bizarrap Coachella 2024 Vélez Sarsfield Jersey",
   "desc_es": "Representación de indumentaria 3D - Bizarrap Coachella 2024, camiseta Vélez Sarsfield"
@@ -221,13 +221,13 @@
    "Trabajos/Duki_Bust.webp"
   ],
   "category": "Urban / Lifestyle",
-  "color": "#ffffff",
+  "color": "#cccccc",
   "layout": "pairs",
   "desc_es": "Usando Blender y Marvelous Designer recreé uno de los outfits usados por Duki en el videoclip de Givenchy.",
   "desc_en": "Using Blender and Marvelous Designer I recreated one of Duki’s outfits used in the Givenchy music video."
  },
  {
-  "title": "CACT.US JACK × NIKE",
+  "title": "Nike X Cactus Jack",
   "slug": "cact-us-jack-nike",
   "section": "playground",
   "cover": "Trabajos/cactusrender2.png",
@@ -235,8 +235,10 @@
    "Trabajos/cactusrender2.png"
   ],
   "category": "Collaboration / Concept",
-  "color": "#ffffff",
-  "big": true
+  "color": "#52341a",
+  "big": true,
+  "desc_en": "3D Cloth Simulation - Nike X Cactus Jack 2022",
+  "desc_es": "Simulación de indumentaria 3D - Nike X Cactus Jack 2022"
  },
  {
   "title": "Camiseta GELP - Fantasy",
@@ -250,9 +252,9 @@
    "Trabajos/GELP_prematch2.webp"
   ],
   "category": "Fútbol / Prematch",
-  "color": "#ffffff",
+  "color": "#e6e2da",
   "layout": "pairs",
   "desc_es": "Diseño conceptual indumentaria Club Gimnasia y Esgrima La Plata\n\nTITULAR / ALTERNATIVA / PRE-MATCH",
-  "desc_en": "Concept apparel design for Club Gimnasia y Esgrima La Plata\n\nHOME / ALTERNATE / PRE-MATCH"
+  "desc_en": "Concept apparel design for Club Gimnasia y Esgrima La Plata\n\nHOME / AWAY / PRE-MATCH"
  }
 ]
