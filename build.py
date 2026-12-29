@@ -16,6 +16,13 @@ def tr(tag,p,k):
     return f'<{tag}{a}>{e(es or en)}</{tag}>'
 def shots(p,R):
     m=[media(x,R,p['title'],'muted loop autoplay controls') for x in p.get('gallery') or [p['cover']]]
+    if p.get('rows'):
+        out=''; i=0
+        for n,size in enumerate(p['rows']):
+            g=m[i:i+size]; i+=size
+            out+=f'<div class="full">{"".join(g)}</div>' if g[0].startswith('<video') else f'<div class="row">{"".join(g)}</div>'
+            if n==0 and p.get('mid_es'): out+=f'<p class="mid" data-en="{e(p.get("mid_en") or p["mid_es"])}">{e(p["mid_es"])}</p>'
+        return out
     if p.get('layout')=='pairs':
         out=''; row=[]
         for x in m+['']:
