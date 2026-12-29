@@ -16,6 +16,10 @@ def tr(tag,p,k):
     return f'<{tag}{a}>{e(es or en)}</{tag}>'
 def shots(p,R):
     m=[media(x,R,p['title'],'muted loop autoplay controls') for x in p.get('gallery') or [p['cover']]]
+    if p['section']=='work' and p.get('rows'):
+        out=''; i=0
+        for size in p['rows']: out+=f'<div class="row">{"".join(m[i:i+size])}</div>'; i+=size
+        return out+''.join(m[i:])
     if p.get('rows'):
         out=''; i=0
         for n,size in enumerate(p['rows']):
