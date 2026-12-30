@@ -522,9 +522,18 @@ nav .nav-logo{font-size:1.45rem}
 .project:not(.play) .media img,.project:not(.play) .media video{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;background:none;margin:0 0 .75rem}
 .project:not(.play) .media .row{display:flex;gap:.75rem;margin-bottom:.75rem;align-items:flex-start}
 .project:not(.play) .media .row>*{flex:1 1 0;width:0;min-width:0;margin:0}
-.project:not(.play) .media .row>video.tall:only-child{flex:0 1 360px!important;width:100%;margin:0 auto}
+.project:not(.play) .media .row>video.tall:only-child{flex:0 1 280px!important;width:100%;margin:0 auto}
 @media(max-width:600px){.project:not(.play) .media .row{flex-direction:column}.project:not(.play) .media .row>*{flex:none!important;width:100%}}
 
 /* Camiseta titular: imagen principal y video más chicos */
 .project:not(.play) .media .row:has(img[src$="TIT%202026.jpg"]){max-width:640px;margin-left:auto;margin-right:auto}
 .project:not(.play) .media:has(img[src$="TIT%202026.jpg"]){max-width:672px}
+
+.project .media>img,.project .media .row img{cursor:zoom-in}
+/* Cápsula Lifestyle: productos más grandes y juntos */
+.project:not(.play) .media .row:has(img[src*="CAT_Lifestyle_producto"]){max-width:900px;gap:0;margin:0 auto}
+.project:not(.play) .media .row img[src*="CAT_Lifestyle_producto"]{margin:0}
+/* Camiseta titular: el video entra entero en la pantalla */
+.project:not(.play) .media:has(img[src$="TIT%202026.jpg"]){max-width:min(560px,max(340px,calc((100vh - 400px)*1.31 + 2.75rem)))}
+/* Edición especial: lo más grande posible sin pasar el alto de la pantalla */
+.project:not(.play) .media:has(img[src$="ESTRELLAS.jpg"]){max-width:min(1250px,max(700px,calc((100vh - 100px)*1.29 + 2rem)))}
