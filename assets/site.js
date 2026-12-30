@@ -218,3 +218,13 @@ box.append(big);document.body.append(box,x);document.body.style.overflow='hidden
 /* Trabajos: cada fila reparte el ancho para que todo quede a la misma altura y sin recortes */
 document.querySelectorAll('.project:not(.play) .media .row>*').forEach(el=>{const v=el.tagName==='VIDEO',fit=()=>{const w=v?el.videoWidth:el.naturalWidth,h=v?el.videoHeight:el.naturalHeight;if(w&&h){el.style.flexGrow=w/h;el.classList.toggle('tall',h>w)}};
 if(v?el.readyState>0:el.complete)fit();else el.addEventListener(v?'loadedmetadata':'load',fit)});
+
+/* Trabajos: cada fila de imágenes o video entra entera en la pantalla, debajo de la barra superior */
+document.querySelectorAll('.project:not(.play) .media').forEach(box=>{
+if(box.querySelector('img[src*="CAT_Lifestyle_producto"]'))return;
+const items=[...box.querySelectorAll('img,video')],ratio=el=>el.tagName==='VIDEO'?el.videoWidth/el.videoHeight:el.naturalWidth/el.naturalHeight;
+const fit=()=>{box.style.maxWidth='';if(innerWidth<=600){items.forEach(el=>{el.style.maxHeight=(innerHeight-100)+'px';el.style.objectFit='contain'});return}
+items.forEach(el=>el.style.maxHeight='');const H=Math.max(360,innerHeight-document.querySelector('nav').offsetHeight-32),pad=2*parseFloat(getComputedStyle(box).paddingLeft);
+let W=box.clientWidth-pad;[...box.children].forEach(row=>{const els=row.classList.contains('row')?[...row.children]:[row],sum=els.reduce((t,el)=>t+(ratio(el)||0),0);if(sum)W=Math.min(W,H*sum+(els.length-1)*12)});
+box.style.maxWidth=(W+pad)+'px'};
+items.forEach(el=>el.addEventListener(el.tagName==='VIDEO'?'loadedmetadata':'load',fit));addEventListener('resize',fit);fit()});
